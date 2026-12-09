@@ -98,4 +98,7 @@ Social supports the shelf. Pers is bought in shops, on price and visibility, so 
 - Home care (cleaning products, Abraziv hand paste): the red or white Pers wordmark.
 - Personal care (the 3 L liquid soaps): the blue Pers badge (`pers-personal-care.png`, vector master `pers-personal-care.pdf`). Use it only on personal-care posts, on `red`, `sun` or white, never on `blue`; 110 px tall on posts.
 - Never mix soaps and cleaning products in one post or one row.
+- A pack never sits on a ground of its own colour: no red Floor Cleaner on `red`, no yellow dish liquid or pale 4 L jugs on `sun`.
+- Rows: four packs at most on a range post and three on a thanks post, so each pack stays big; five only on the greeting.
+- Two range-style posts (a row of packs) never run on consecutive days.
 - Cooktop Cleaner is paused: its cut-out is in Legacy and it does not appear in posts.
