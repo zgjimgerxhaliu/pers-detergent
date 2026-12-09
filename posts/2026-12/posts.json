@@ -10,7 +10,7 @@
   "head": "Pllaka pa yndyrë",
   "pillar": "Product",
   "caption": "Yndyra ngjitet në pllakën e gatimit sa herë që gatuani. Pers Cooktop Cleaner e heq pa e gërvishtur sipërfaqen dhe e lë me shkëlqim.\n\nKërkojeni Pers në dyqanin tuaj.\n\n#Pers #PastroMëShumë #Kosova",
-  "file": "2026-12-14-pers-pllaka-pa-yndyre.png"
+  "file": "2026-12-14-pers-pllaka-pa-yndyre-v2.png"
  },
  {
   "n": 2,
@@ -53,29 +53,30 @@
   "head": "Familja Pers",
   "pillar": "Range",
   "caption": "Nga kuzhina te banjoja: produkte pastrimi të prodhuara në Kosovë, për çdo kënd të shtëpisë.\n\nKërkojeni Pers në dyqanin tuaj.\n\n#Pers #PastroMëShumë #Kosova",
-  "file": "2026-12-19-pers-familja-pers.png"
+  "file": "2026-12-19-pers-familja-pers-v2.png"
  },
  {
   "n": 5,
   "date": "2026-12-21",
   "time": "13:00",
   "week": 2,
-  "template": "HeroPost",
+  "template": "BigWordPost",
   "ground": "red",
   "pack": "mold",
   "head": "Banjo pa myk",
   "pillar": "Product",
   "caption": "Në dimër banjoja ajroset më pak dhe myku shfaqet më shpejt në fuga e në qoshe. Pers Kundër Mykut vepron shpejt; pas pastrimit, hapni dritaren për pak minuta.\n\nKërkojeni Pers në dyqanin tuaj.\n\n#Pers #PastroMëShumë #Kosova",
-  "file": "2026-12-21-pers-banjo-pa-myk.png"
+  "file": "2026-12-21-pers-banjo-pa-myk-v2.png",
+  "word": "MYK"
  },
  {
   "n": 6,
   "date": "2026-12-23",
   "time": "19:00",
   "week": 2,
-  "template": "TipPost",
-  "ground": "blue",
-  "pack": "cooktop",
+  "template": "QuestionPost",
+  "ground": "sun",
+  "pack": "bleach750",
   "head": "Gati për mysafirët?",
   "steps": [
    "Pastroni pllakën",
@@ -83,36 +84,36 @@
    "Ajrosni shtëpinë"
   ],
   "pillar": "Tip",
-  "caption": "Festat sjellin mysafirë dhe shumë gatim. Tri punë të shpejta e bëjnë shtëpinë gati para se të bjerë zilja.\n\nKërkojeni Pers në dyqanin tuaj.\n\n#Pers #PastroMëShumë #Kosova",
-  "file": "2026-12-23-pers-gati-per-mysafiret.png"
+  "caption": "Festat sjellin mysafirë dhe shumë gatim. Kuzhina, banjoja apo dyshemeja: cila punë ju merr më shumë kohë para se të vijnë? Na shkruani në komente.\n\nKërkojeni Pers në dyqanin tuaj.\n\n#Pers #PastroMëShumë #Kosova",
+  "file": "2026-12-23-pers-gati-per-mysafiret-v2.png"
  },
  {
   "n": 7,
   "date": "2026-12-25",
   "time": "10:00",
   "week": 2,
-  "template": "HeroPost",
-  "ground": "blue",
+  "template": "SplitPost",
+  "ground": "red",
   "pack": "bleach750",
   "head": "Banjo që shkëlqen",
   "pillar": "Product",
   "holiday": true,
   "caption": "Lavamani dhe tualeti janë vendet që mysafirët i shohin të parat. Pers Super Bleach largon njollat dhe lë një aromë të freskët pranvere.\n\nKërkojeni Pers në dyqanin tuaj.\n\n#Pers #PastroMëShumë #Kosova",
-  "file": "2026-12-25-pers-banjo-qe-shkelqen.png"
+  "file": "2026-12-25-pers-banjo-qe-shkelqen-v2.png"
  },
  {
   "n": 8,
   "date": "2026-12-26",
   "time": "13:00",
   "week": 2,
-  "template": "HeroPost",
-  "ground": "red",
+  "template": "CloseUpPost",
+  "ground": "blue",
   "pack": "dish",
   "head": "Enë që shkëlqejnë",
   "pillar": "Product",
   "holiday": true,
   "caption": "Pas darkave të festave, enët janë shumë. Pers me aromë limoni e heq yndyrën me lehtësi, edhe nga tavat më të vështira.\n\nKërkojeni Pers në dyqanin tuaj.\n\n#Pers #PastroMëShumë #Kosova",
-  "file": "2026-12-26-pers-ene-qe-shkelqejne.png"
+  "file": "2026-12-26-pers-ene-qe-shkelqejne-v2.png"
  },
  {
   "n": 9,
@@ -131,34 +132,35 @@
   "pillar": "Tip",
   "holiday": true,
   "caption": "Në dimër, avulli nga gatimi dhe rrobat që thahen brenda e shtojnë lagështinë në mure. Pastroni mykun sapo ta shihni dhe ajrosni çdo ditë.\n\nKërkojeni Pers në dyqanin tuaj.\n\n#Pers #PastroMëShumë #Kosova",
-  "file": "2026-12-28-pers-myk-ne-mur.png"
+  "file": "2026-12-28-pers-myk-ne-mur-v2.png"
  },
  {
   "n": 10,
   "date": "2026-12-29",
   "time": "10:00",
   "week": 3,
-  "template": "HeroPost",
+  "template": "DuoPost",
   "ground": "blue",
   "pack": "jug",
   "head": "Pastrimi i fundvitit",
   "pillar": "Value",
   "holiday": true,
   "caption": "Para Vitit të Ri, shumë familje e pastrojnë shtëpinë nga fillimi në fund. Bidoni 4 L mjafton për punën e madhe, pa vrapuar në dyqan në mes të saj.\n\nKërkojeni Pers në dyqanin tuaj.\n\n#Pers #PastroMëShumë #Kosova",
-  "file": "2026-12-29-pers-pastrimi-i-fundvitit.png"
+  "file": "2026-12-29-pers-pastrimi-i-fundvitit-v2.png",
+  "pack2": "bleach750"
  },
  {
   "n": 11,
   "date": "2026-12-30",
   "time": "13:00",
   "week": 3,
-  "template": "RangePost",
-  "ground": "red",
+  "template": "ThanksPost",
+  "ground": "sun",
   "head": "Faleminderit",
   "pillar": "Range",
   "holiday": true,
   "caption": "Faleminderit që zgjodhët Pers këtë vit, në shtëpinë tuaj dhe në raftet e dyqaneve ku blini çdo javë.\n\n#Pers #PastroMëShumë #Kosova",
-  "file": "2026-12-30-pers-faleminderit.png"
+  "file": "2026-12-30-pers-faleminderit-v2.png"
  },
  {
   "n": 12,
@@ -171,6 +173,6 @@
   "pillar": "Greeting",
   "holiday": true,
   "caption": "Ju urojmë një vit të ri me shëndet, me shtëpi plot gëzim dhe me më shumë kohë për njerëzit që doni.\n\nGëzuar 2027 nga ekipi i Pers.\n\n#Pers #PastroMëShumë #Kosova",
-  "file": "2026-12-31-pers-gezuar-vitin-e-ri.png"
+  "file": "2026-12-31-pers-gezuar-vitin-e-ri-v2.png"
  }
 ]
