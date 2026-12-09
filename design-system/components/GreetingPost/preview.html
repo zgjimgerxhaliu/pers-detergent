@@ -1,0 +1,11 @@
+<!-- @dsCard group="Templates" height=640 subtitle="Greeting post 1080 × 1350 for holidays: greeting, big year, two packs" -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&family=Barlow:wght@500;600;700&display=swap">
+<div class="pp-root" style="padding:16px;background:#f2eee8">
+  <div class="pp-stage" data-w="1080" data-h="1350" data-max="600"><div class="pp-artboard"><div class="pp-post g-red"><h2 class="pp-head" style="left:64px;top:72px;width:620px">Gëzuar Vitin e Ri</h2><div class="pp-num n-sun" style="position:absolute;left:56px;top:560px">2027</div><div style="position:absolute;right:20px;bottom:150px;display:flex;align-items:flex-end"><img src="/_blob/4439907bf82ef27db46c01755df29508" style="height:520px;width:auto;margin:0 -6px;filter:drop-shadow(0 40px 30px var(--shade))"><img src="/_blob/7b689509c9cebbb26a4e2f57ef55be3b" style="height:500px;width:auto;margin:0 -6px;filter:drop-shadow(0 40px 30px var(--shade))"></div><img class="pp-logo" src="/_blob/791f08ff33e7f58fe1269f760a4e6dbe" alt="Pers"></div></div></div>
+</div>
+<script>
+function ppFit(){document.querySelectorAll('.pp-stage').forEach(function(s){
+var w=+s.dataset.w,h=+s.dataset.h,m=+s.dataset.max,avail=(s.parentElement.clientWidth||w);
+var k=Math.min(avail/w,m/h,1);s.style.width=(w*k)+'px';s.style.height=(h*k)+'px';
+s.firstElementChild.style.transform='scale('+k+')';});}
+ppFit();addEventListener('resize',ppFit);</script>

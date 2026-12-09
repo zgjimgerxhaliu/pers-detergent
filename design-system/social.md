@@ -71,4 +71,15 @@ Social supports the shelf. Pers is bought in shops, on price and visibility, so 
 
 ## Templates
 
-`HeroPost`, `UsesPost`, `EquationPost`, `TipPost`, `RangePost`, `WhereToBuy`, `ReelCover`, `Story`, `PollStory`; elements `Logo` and `Grounds`. Older templates are kept in `archived/`.
+- Product: `HeroPost`, `CloseUpPost`, `BigWordPost`, `SplitPost`, `DuoPost`, `UsesPost`, `EquationPost`, `RangePost`.
+- Conversation and help: `TipPost`, `QuestionPost`, `PollStory`, `WhereToBuy`.
+- Moments: `GreetingPost`, `ThanksPost`.
+- Video and stories: `ReelCover`, `Story`.
+- Elements: `Logo`, `Grounds`. Older templates are kept in `archived/`.
+
+## Variety rule
+
+- No template twice in the same week, and never twice in a row.
+- At least two different grounds a week; no more than two posts in a row on the same ground.
+- At least one conversation post (`TipPost` or `QuestionPost`) a week.
+- The monthly review checks which templates did best and shifts the mix, but keeps every template in rotation until it has at least three measured posts.

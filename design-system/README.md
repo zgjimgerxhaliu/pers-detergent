@@ -11,6 +11,7 @@ One flat ground, one giant pack, a few big words. Nothing else.
 - **At most two pieces of text on the image**: a headline of 2 to 4 words, and one number or three very short steps. Everything else goes in the caption.
 - **Text never touches the pack.** Text keeps its own column (usually the left 440 to 560 px) with at least 120 px clear to the pack.
 - **One proof per post**: a number we control (uses per pack, pack equation), never a shelf price.
+- **Vary the layout, not the brand.** Sixteen templates share the same grounds, type, wordmark and giant real packs; rotate them by the variety rule in the social playbook so the feed never repeats itself.
 
 ## What we take from the big brands
 
@@ -54,7 +55,7 @@ Three post grounds: `red` (the brand), `blue` and `sun`, so every pack can stand
 
 ## Imagery
 
-- Packs: real cut-outs from the Cutouts group, with `shadow-pack`, shown exactly as the pack is: no part of the pack may let the ground show through (the Cutouts were re-cut in December 2026 so caps, triggers and clear plastic stay as on the real pack). AI cannot reproduce our labels.
+- Packs: real cut-outs from the Cutouts group, with `shadow-pack`, shown exactly as the pack is: no part of the pack may let the ground show through, and no floor shadow or white edge may remain under it. Check every cut-out at full size on a dark ground before use. AI cannot reproduce our labels.
 - Several renders have garbled text (glass cleaner, cream cleaner, floor cleaner): do not post them until replaced with photos of the real pack.
 - Every claim printed on a pack is a claim the post makes. Resolve the pack claims in the Claims section before those packs appear large: Super Bleach "100% germ kill / + disinfects", dishwashing "2X Foam & Clean Power", mold remover "under 1 minute", hand sanitizer "99.99%".
 - Real results only in reels: our own unedited video. AI or stock images never show a result.

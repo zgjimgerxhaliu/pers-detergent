@@ -10,9 +10,9 @@
           "type": "image/png"
         },
         "cooktop-cleaner-degreaser-cutout.png": {
-          "blob": "31119443317b4ae056cfaeff2038381e",
+          "blob": "7b689509c9cebbb26a4e2f57ef55be3b",
           "name": "cooktop-cleaner-degreaser-cutout.png",
-          "size": 594314,
+          "size": 598204,
           "type": "image/png"
         },
         "cream-cleaner-cutout.png": {
@@ -52,9 +52,9 @@
           "type": "image/png"
         },
         "mold-remover-cutout.png": {
-          "blob": "aa73f59c1a8a45be3613211a99249bde",
+          "blob": "66f0a5db38e80182785a33ff6b0a6cbf",
           "name": "mold-remover-cutout.png",
-          "size": 525247,
+          "size": 530519,
           "type": "image/png"
         },
         "super-bleach-4l-cutout.png": {
@@ -302,9 +302,9 @@
   ],
   "lastChange": {
     "by": "Zgjim",
-    "at": "2026-12-09T14:55:00Z",
+    "at": "2026-12-09T17:40:00Z",
     "via": "Claude chat",
-    "note": "Re-cut five pack images so triggers and caps keep their real colour; wordmark only white on red/blue and red on sun; personal care out for now; equation post without the sum line."
+    "note": "Floor shadow removed from Mold Remover and Cooktop Cleaner cut-outs; seven new templates (BigWord, Question, Split, CloseUp, Duo, Thanks, Greeting) and a variety rule."
   },
   "layout": "files",
   "libraries": [],
