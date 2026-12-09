@@ -379,9 +379,9 @@
   ],
   "lastChange": {
     "by": "Zgjim",
-    "at": "2026-12-09T18:25:00Z",
+    "at": "2026-12-09T18:30:00Z",
     "via": "Claude chat",
-    "note": "Review fixes: no pack on its own colour, fewer and bigger packs in range and thanks rows, no two range rows on consecutive days."
+    "note": "New CarouselPost and Reel templates with rules."
   },
   "layout": "files",
   "libraries": [],

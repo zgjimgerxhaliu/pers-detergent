@@ -74,7 +74,8 @@ Social supports the shelf. Pers is bought in shops, on price and visibility, so 
 - Product: `HeroPost`, `CloseUpPost`, `BigWordPost`, `SplitPost`, `DuoPost`, `UsesPost`, `EquationPost`, `RangePost`.
 - Conversation and help: `TipPost`, `QuestionPost`, `PollStory`, `WhereToBuy`.
 - Moments: `GreetingPost`, `ThanksPost`.
-- Video and stories: `ReelCover`, `Story`.
+- Video and stories: `Reel`, `ReelCover`, `Story`.
+- Multi-image: `CarouselPost`.
 - Elements: `Logo`, `Grounds`. Older templates are kept in `archived/`.
 
 ## Variety rule
@@ -102,3 +103,9 @@ Social supports the shelf. Pers is bought in shops, on price and visibility, so 
 - Rows: four packs at most on a range post and three on a thanks post, so each pack stays big; five only on the greeting.
 - Two posts with a row of four or more packs never run on consecutive days.
 - Cooktop Cleaner is paused: its cut-out is in Legacy and it does not appear in posts.
+
+## Carousel and reel
+
+- Carousel: 5 to 10 slides of 1080 × 1350. Cover, one idea per slide, a closing slide that asks people to save it. One pack per step slide, ground changes every slide, slide counter top right. Best for checklists and how-tos, which people save.
+- Reel: 15 s, 1080 × 1920, 30 fps. Title within the first second, a change every 2 to 3 s, product visible by 3 s, close on the logo and where to buy. Motion graphics until we have real footage; real footage of a clean result will beat it.
+- At most one carousel and one reel a week, on top of the four posts.
