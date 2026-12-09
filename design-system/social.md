@@ -109,3 +109,8 @@ Social supports the shelf. Pers is bought in shops, on price and visibility, so 
 - Carousel: 5 to 10 slides of 1080 × 1350. Cover, one idea per slide, a closing slide that asks people to save it. One pack per step slide, ground changes every slide, slide counter top right. Best for checklists and how-tos, which people save.
 - Reel: 15 s, 1080 × 1920, 30 fps. Title within the first second, a change every 2 to 3 s, product visible by 3 s, close on the logo and where to buy. Motion graphics until we have real footage; real footage of a clean result will beat it.
 - At most one carousel and one reel a week, on top of the four posts.
+
+## Captions
+
+- The caption never repeats what the image already says (headline, steps, product names on a row). It adds what the image cannot: why, how long, when, a small method, or a question.
+- Two to four short sentences, then "Kërkojeni Pers në dyqanin tuaj." where it fits, then the hashtags.
