@@ -83,3 +83,12 @@ Social supports the shelf. Pers is bought in shops, on price and visibility, so 
 - At least two different grounds a week; no more than two posts in a row on the same ground.
 - At least one conversation post (`TipPost` or `QuestionPost`) a week.
 - The monthly review checks which templates did best and shifts the mix, but keeps every template in rotation until it has at least three measured posts.
+
+## Layout rules
+
+- More than one pack: the same gap between every pack (24 px for a range, 40 px for two), no overlaps, all standing on one line.
+- A single pack may tilt between 6° and 14°; packs in a row stay upright.
+- Logo clear zone: no pack or text touches the Pers wordmark at the bottom left.
+- Headlines use line-height 1.0 (large) and 1.02 (small) so the dots on Ë never touch the line above.
+- No volume maths or pack-size labels on the image; sizes go in the caption.
+- Before publishing, render the post and check that no text overlaps a pack or other text.

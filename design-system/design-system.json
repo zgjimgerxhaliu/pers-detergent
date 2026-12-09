@@ -58,9 +58,9 @@
           "type": "image/png"
         },
         "super-bleach-4l-cutout.png": {
-          "blob": "2f544875836110227a1e4811974ee8d2",
+          "blob": "d77772e1cd4463167475effa26865377",
           "name": "super-bleach-4l-cutout.png",
-          "size": 821049,
+          "size": 813031,
           "type": "image/png"
         },
         "super-bleach-spring-fresh-cutout.png": {
@@ -302,9 +302,9 @@
   ],
   "lastChange": {
     "by": "Zgjim",
-    "at": "2026-12-09T17:40:00Z",
+    "at": "2026-12-09T18:00:00Z",
     "via": "Claude chat",
-    "note": "Floor shadow removed from Mold Remover and Cooktop Cleaner cut-outs; seven new templates (BigWord, Question, Split, CloseUp, Duo, Thanks, Greeting) and a variety rule."
+    "note": "Fixed Super Bleach 4 L cut-out label; packs tilted on single-pack templates; equal gaps in multi-pack rows; Equation labels removed; Duo raised clear of the logo; festive Greeting with five packs; headline line-height raised for diacritics; layout rules in social.md."
   },
   "layout": "files",
   "libraries": [],
