@@ -1,0 +1,11 @@
+<!-- @dsCard group="Templates" height=660 subtitle="Poll story 1080 × 1920: one short question, space for the poll sticker" -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&family=Barlow:wght@500;600;700&display=swap">
+<div class="pp-root" style="padding:16px;background:#f2eee8">
+  <div class="pp-stage" data-w="1080" data-h="1920" data-max="620"><div class="pp-artboard"><div class="pp-story g-blue"><img class="pp-logo" src="/_blob/791f08ff33e7f58fe1269f760a4e6dbe" alt="Pers" style="top:280px;bottom:auto;height:110px"><span class="pp-kick" style="left:64px;top:450px;background:var(--sun);color:var(--ink)">Pyetja e javës</span><h2 class="pp-head" style="left:64px;right:64px;top:540px;font-size:140px">Ku i blini detergjentët?</h2><div style="position:absolute;left:160px;right:160px;top:1130px;padding:32px;border-radius:24px;border:4px dashed rgba(255,255,255,.6);display:flex;flex-direction:column;gap:24px"><div style="padding:28px;border-radius:20px;background:var(--white);color:var(--ink);font-family:var(--font-body);font-weight:700;font-size:44px;text-align:center">Supermarket</div><div style="padding:28px;border-radius:20px;background:var(--white);color:var(--ink);font-family:var(--font-body);font-weight:700;font-size:44px;text-align:center">Dyqan i lagjes</div></div><div class="pp-safe" style="top:0;height:250px">Top 250 px: no text</div><div class="pp-safe" style="bottom:0;height:340px">Bottom 340 px: no text</div></div></div></div>
+</div>
+<script>
+function ppFit(){document.querySelectorAll('.pp-stage').forEach(function(s){
+var w=+s.dataset.w,h=+s.dataset.h,m=+s.dataset.max,avail=(s.parentElement.clientWidth||w);
+var k=Math.min(avail/w,m/h,1);s.style.width=(w*k)+'px';s.style.height=(h*k)+'px';
+s.firstElementChild.style.transform='scale('+k+')';});}
+ppFit();addEventListener('resize',ppFit);</script>

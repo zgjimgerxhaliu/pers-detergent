@@ -1,0 +1,11 @@
+<!-- @dsCard group="Templates" height=640 subtitle="Where-to-buy post 1080 × 1350: retailer names and one big pack" -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&family=Barlow:wght@500;600;700&display=swap">
+<div class="pp-root" style="padding:16px;background:#f2eee8">
+  <div class="pp-stage" data-w="1080" data-h="1350" data-max="600"><div class="pp-artboard"><div class="pp-post g-blue"><h2 class="pp-head-s" style="left:64px;top:64px">Ku ta gjeni?</h2><div style="position:absolute;left:64px;top:290px;display:flex;flex-direction:column;gap:30px"><div class="pp-label" style="font-size:64px">[Rrjeti 1]</div><div class="pp-label" style="font-size:64px">[Rrjeti 2]</div><div class="pp-label" style="font-size:64px">[Rrjeti 3]</div><div class="pp-label" style="font-size:64px">[Rrjeti 4]</div></div><img class="pp-pack" src="/_blob/4439907bf82ef27db46c01755df29508" alt="Pers Dishwashing Liquid" style="right:40px;top:120px;height:1160px"><img class="pp-logo" src="/_blob/791f08ff33e7f58fe1269f760a4e6dbe" alt="Pers"></div></div></div>
+</div>
+<script>
+function ppFit(){document.querySelectorAll('.pp-stage').forEach(function(s){
+var w=+s.dataset.w,h=+s.dataset.h,m=+s.dataset.max,avail=(s.parentElement.clientWidth||w);
+var k=Math.min(avail/w,m/h,1);s.style.width=(w*k)+'px';s.style.height=(h*k)+'px';
+s.firstElementChild.style.transform='scale('+k+')';});}
+ppFit();addEventListener('resize',ppFit);</script>

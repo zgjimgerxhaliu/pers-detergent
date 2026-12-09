@@ -1,0 +1,74 @@
+# Social media playbook
+
+## What social is for
+
+Social supports the shelf. Pers is bought in shops, on price and visibility, so social has three jobs:
+
+1. **Make the packs recognisable**: giant bottle, flat ground, every time.
+2. **Prove value** with numbers we control: uses per pack and pack equations, never a shelf price.
+3. **Build trust in a local product**: real results on video, quick answers to comments.
+
+## Channels
+
+- **Facebook and Instagram**: the same posts on both. Facebook reaches more adults in Kosovo; Instagram's audience is more balanced by gender and growing faster.
+- **TikTok, Instagram Reels and Facebook Reels**: the same weekly 15-second reel on all three. Short, useful video is where Clorox and Unilever find most of their engagement; we start small with one reel a week.
+
+## Weekly rhythm
+
+| Day | Post | Template |
+|---|---|---|
+| Monday | Objekti i javës reel | `ReelCover` + 15 s video |
+| Wednesday | Product proof | `UsesPost` or `EquationPost` (alternate) |
+| Friday | Tip or range | `TipPost`, `HeroPost` or `RangePost` |
+| Every week | 1 poll + 2 to 4 product stories | `PollStory`, `Story` |
+| Pinned | Where to buy | `WhereToBuy` |
+
+- One product family a week, so its pack and ground repeat across the week.
+- Change days and times every 2 weeks until a pattern shows.
+
+## The weekly reel (15 s)
+
+- 0–3 s: the dirty object, close up (the hook).
+- 3–6 s: spray or apply.
+- 6–10 s: one wipe, one take.
+- 10–13 s: the clean result, close up.
+- 13–15 s: the pack on its ground and "E gjeni në…".
+- Real object, real light, never edited. On-screen text in Albanian, readable without sound, inside the safe zones.
+
+| Object | Product | Ground |
+|---|---|---|
+| Pllaka e kuzhinës | Cooktop Cleaner | `blue` |
+| Enët, tava | Dishwashing liquid | `red` |
+| Pllakat e banjos | Mold Remover | `red` |
+| Tualeti, lavamani | Super Bleach | `blue` |
+| Çajniku | Pers Kireç | `sun` |
+| Dritarja | Glass Cleaner | `sun` |
+| Dyshemeja, shkallët | Floor Cleaner | `sun` |
+| Duart pas punës | Abraziv | `sun` |
+
+## Community (from Clorox)
+
+- Answer every comment and message within a day, in Albanian, with the product and where to buy.
+- Turn good questions into the next `TipPost` or reel.
+- Later: one Pers "expert" face (a real staff member) answering stain and cleaning questions on video.
+
+## Captions
+
+- 1 to 3 short lines: the benefit or detail the image leaves out, one number, where to buy.
+- Pattern: "Një shishe mjafton për rreth XX pastrime të pllakës. E gjeni në [rrjetet]. #Pers #PastroMëShumë"
+- No price, no competitor names, no unproven claims. 2 or 3 hashtags.
+
+## Images
+
+- Packs: real cut-outs only.
+- AI-generated or stock images: backgrounds only, approved before use, never a result.
+
+## Measuring
+
+- Per post: reach, saves, shares, messages and "Ku ta gjej?" questions. Saves and shares count more than likes.
+- Per month: our sales to shops in the areas we promoted, from our own sales data, against the month before; ask partner retailers for their monthly Pers sales.
+- After 8 weeks: rewrite the shopper profile from the polls and the engagers' age and gender; keep the templates and days that worked, drop the rest.
+
+## Templates
+
+`HeroPost`, `UsesPost`, `EquationPost`, `TipPost`, `RangePost`, `WhereToBuy`, `ReelCover`, `Story`, `PollStory`; elements `Logo` and `Grounds`. Older templates are kept in `archived/`.

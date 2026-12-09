@@ -1,0 +1,11 @@
+<!-- @dsCard group="Templates" height=640 subtitle="Hero post 1080 × 1350: one ground, a giant pack, 2 to 4 words" -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&family=Barlow:wght@500;600;700&display=swap">
+<div class="pp-root" style="padding:16px;background:#f2eee8">
+  <div class="pp-stage" data-w="1080" data-h="1350" data-max="600"><div class="pp-artboard"><div class="pp-post g-blue"><h2 class="pp-head" style="left:64px;top:72px;width:440px">Pllaka pa yndyrë</h2><img class="pp-pack" src="/_blob/31119443317b4ae056cfaeff2038381e" alt="Pers Cooktop Cleaner" style="right:10px;top:140px;height:1170px"><img class="pp-logo" src="/_blob/791f08ff33e7f58fe1269f760a4e6dbe" alt="Pers"></div></div></div>
+</div>
+<script>
+function ppFit(){document.querySelectorAll('.pp-stage').forEach(function(s){
+var w=+s.dataset.w,h=+s.dataset.h,m=+s.dataset.max,avail=(s.parentElement.clientWidth||w);
+var k=Math.min(avail/w,m/h,1);s.style.width=(w*k)+'px';s.style.height=(h*k)+'px';
+s.firstElementChild.style.transform='scale('+k+')';});}
+ppFit();addEventListener('resize',ppFit);</script>

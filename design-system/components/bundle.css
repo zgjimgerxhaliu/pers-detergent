@@ -1,0 +1,43 @@
+/* Pers social kit v2 (bold bottle) — every value comes from tokens.css custom properties. */
+
+.pp-root { font-family: var(--font-body); color: var(--ink); -webkit-font-smoothing: antialiased; }
+
+/* Stage: lays a 1080 px artboard into a preview frame at a reduced scale */
+.pp-stage { position: relative; overflow: hidden; }
+.pp-artboard { position: absolute; top: 0; left: 0; width: 1080px; transform-origin: 0 0; overflow: hidden; }
+
+/* Canvases */
+.pp-post { position: relative; width: 1080px; height: 1350px; overflow: hidden; }
+.pp-story { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
+
+/* Grounds: one flat colour, full bleed */
+.g-red { background: var(--red); color: var(--white); }
+.g-blue { background: var(--blue); color: var(--white); }
+.g-sky { background: var(--sky); color: var(--ink); }
+.g-sun { background: var(--sun); color: var(--ink); }
+.g-cream { background: var(--cream); color: var(--ink); }
+
+/* Type */
+.pp-head { position: absolute; margin: 0; font-family: var(--font-display); font-weight: 800; font-size: 150px; line-height: 0.88; text-transform: uppercase; }
+.pp-head-s { position: absolute; margin: 0; font-family: var(--font-display); font-weight: 800; font-size: 110px; line-height: 0.9; text-transform: uppercase; }
+.pp-num { font-family: var(--font-display); font-style: italic; font-weight: 800; font-size: 340px; line-height: 0.8; }
+.pp-label { font-family: var(--font-display); font-weight: 800; font-size: 48px; line-height: 1; text-transform: uppercase; }
+.n-sun { color: var(--sun); }
+.n-red { color: var(--red); }
+
+/* Kicker chip */
+.pp-kick { position: absolute; display: inline-flex; padding: var(--space-1) 24px; border-radius: var(--radius-pill); font-family: var(--font-display); font-weight: 800; font-size: 34px; line-height: 1; text-transform: uppercase; letter-spacing: 0.04em; }
+.k-dark { background: var(--ink); color: var(--white); }
+.k-light { background: var(--white); color: var(--ink); }
+
+/* Pack and logo */
+.pp-pack { position: absolute; width: auto; filter: drop-shadow(0 40px 30px var(--shade)); }
+.pp-logo { position: absolute; left: var(--space-4); bottom: var(--space-4); height: 90px; width: auto; }
+
+/* Steps */
+.pp-steps { position: absolute; list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--space-3); counter-reset: s; }
+.pp-steps li { counter-increment: s; display: flex; align-items: center; gap: 24px; font-family: var(--font-body); font-weight: 700; font-size: 48px; line-height: 1.1; }
+.pp-steps li::before { content: counter(s); flex: none; width: 88px; height: 88px; border-radius: var(--radius-pill); background: var(--red); color: var(--white); font-family: var(--font-display); font-weight: 800; font-size: 54px; line-height: 88px; text-align: center; }
+
+/* Story safe-zone guides (remove before export) */
+.pp-safe { position: absolute; left: 0; right: 0; background: rgba(26, 22, 18, 0.10); border: 2px dashed rgba(26, 22, 18, 0.4); box-sizing: border-box; font-family: var(--font-body); font-size: 24px; font-weight: 600; color: var(--ink); display: flex; align-items: center; justify-content: center; }
