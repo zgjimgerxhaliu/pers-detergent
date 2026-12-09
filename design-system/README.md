@@ -32,7 +32,8 @@ We take their methods, not their designs: no copied layouts, colours, characters
 
 ## Logo
 
-- White wordmark on `red` and `blue`; red wordmark on `sun` only. Personal care is left out for now.
+- Home care: white wordmark on `red` and `blue`; red wordmark on `sun` only.
+- Personal care (liquid soaps): the blue Pers badge, on `red`, `sun` or white only, 110 px tall on posts. See Product lines in `social.md`.
 - Bottom-left at the 64 px margin on posts (90 px tall); top-left under the safe zone on stories (110 px).
 - Never recolour, outline, add glow, or set on a photo. The swirl version stays on Super Bleach packs only.
 - The files are traced from pack renders; get the vector masters before any print use.

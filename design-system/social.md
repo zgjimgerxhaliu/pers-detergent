@@ -37,7 +37,7 @@ Social supports the shelf. Pers is bought in shops, on price and visibility, so 
 
 | Object | Product | Ground |
 |---|---|---|
-| Pllaka e kuzhinës | Cooktop Cleaner | `blue` |
+| Çajniku | Pot descaler | `sun` |
 | Enët, tava | Dishwashing liquid | `red` |
 | Pllakat e banjos | Mold Remover | `red` |
 | Tualeti, lavamani | Super Bleach | `blue` |
@@ -87,8 +87,15 @@ Social supports the shelf. Pers is bought in shops, on price and visibility, so 
 ## Layout rules
 
 - More than one pack: the same gap between every pack (24 px for a range, 40 px for two), no overlaps, all standing on one line.
-- A single pack may tilt between 6° and 14°; packs in a row stay upright.
+- Tilt is optional. A single pack may tilt between 6° and 14°, but no more than half of a week's single-pack posts are tilted; the rest stand upright. Packs in a row always stand upright.
 - Logo clear zone: no pack or text touches the Pers wordmark at the bottom left.
 - Headlines use line-height 1.0 (large) and 1.02 (small) so the dots on Ë never touch the line above.
 - No volume maths or pack-size labels on the image; sizes go in the caption.
 - Before publishing, render the post and check that no text overlaps a pack or other text.
+
+## Product lines
+
+- Home care (cleaning products, Abraziv hand paste): the red or white Pers wordmark.
+- Personal care (the 3 L liquid soaps): the blue Pers badge (`pers-personal-care.png`, vector master `pers-personal-care.pdf`). Use it only on personal-care posts, on `red`, `sun` or white, never on `blue`; 110 px tall on posts.
+- Never mix soaps and cleaning products in one post or one row.
+- Cooktop Cleaner is paused: its cut-out is in Legacy and it does not appear in posts.

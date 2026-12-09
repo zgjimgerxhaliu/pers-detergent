@@ -9,16 +9,10 @@
           "size": 473609,
           "type": "image/png"
         },
-        "cooktop-cleaner-degreaser-cutout.png": {
-          "blob": "7b689509c9cebbb26a4e2f57ef55be3b",
-          "name": "cooktop-cleaner-degreaser-cutout.png",
-          "size": 598204,
-          "type": "image/png"
-        },
         "cream-cleaner-cutout.png": {
-          "blob": "0fbf4ce07a2c40d1dae01704b91a91c8",
+          "blob": "92e09b7108cb321e13cc0df58e5817c9",
           "name": "cream-cleaner-cutout.png",
-          "size": 463214,
+          "size": 462767,
           "type": "image/png"
         },
         "dishwashing-liquid-lemon-cutout.png": {
@@ -28,21 +22,21 @@
           "type": "image/png"
         },
         "disinfect-bleach-cutout.png": {
-          "blob": "e0995598b5174b12be0c416a665a6490",
+          "blob": "62af5d20343d72a2e32ec4409a85a790",
           "name": "disinfect-bleach-cutout.png",
-          "size": 361210,
+          "size": 359909,
           "type": "image/png"
         },
         "floor-cleaner-magnolia-1l-cutout.png": {
-          "blob": "fb8febc72076e9233f6cb1a6d874962a",
+          "blob": "30ccaf1645bcbc08758daf9c4ad18948",
           "name": "floor-cleaner-magnolia-1l-cutout.png",
-          "size": 630969,
+          "size": 526235,
           "type": "image/png"
         },
         "glass-cleaner-cutout.png": {
-          "blob": "28648bf2bc4606b756fd93f3c677f783",
+          "blob": "c7cccfb48ce1c17a96438bde818cff90",
           "name": "glass-cleaner-cutout.png",
-          "size": 543072,
+          "size": 572273,
           "type": "image/png"
         },
         "hand-sanitizer-500ml-cutout.png": {
@@ -74,6 +68,60 @@
           "name": "varikin-1l-cutout.png",
           "size": 359036,
           "type": "image/png"
+        },
+        "dishwashing-liquid-4l-cutout.png": {
+          "blob": "0486d835b00d4566844713120b124973",
+          "name": "dishwashing-liquid-4l-cutout.png",
+          "size": 893742,
+          "type": "image/png"
+        },
+        "dishwashing-liquid-1l-cutout.png": {
+          "blob": "c66812145a7a41b08fd3070b13d4c1fb",
+          "name": "dishwashing-liquid-1l-cutout.png",
+          "size": 516913,
+          "type": "image/png"
+        },
+        "liquid-soap-3l-grapefruit-cutout.png": {
+          "blob": "530b8d55e18fa04d890bec2a4f6f6295",
+          "name": "liquid-soap-3l-grapefruit-cutout.png",
+          "size": 536554,
+          "type": "image/png"
+        },
+        "liquid-soap-3l-green-apple-cutout.png": {
+          "blob": "a4bab531df0fb57ab7e8f62573dd7c8c",
+          "name": "liquid-soap-3l-green-apple-cutout.png",
+          "size": 584835,
+          "type": "image/png"
+        },
+        "liquid-soap-3l-lemon-cutout.png": {
+          "blob": "4e748902138b3cd96750c4f31d174c9a",
+          "name": "liquid-soap-3l-lemon-cutout.png",
+          "size": 509994,
+          "type": "image/png"
+        },
+        "liquid-soap-3l-cocos-cutout.png": {
+          "blob": "bd508eba4abb870017c127affa315ca1",
+          "name": "liquid-soap-3l-cocos-cutout.png",
+          "size": 385482,
+          "type": "image/png"
+        },
+        "abraziv-5kg-cutout.png": {
+          "blob": "53b638d6beb57fe20d44349d3706500e",
+          "name": "abraziv-5kg-cutout.png",
+          "size": 1154264,
+          "type": "image/png"
+        },
+        "pot-descaler-cutout.png": {
+          "blob": "0f7679f71e8b44bba0d2cc2a153b987a",
+          "name": "pot-descaler-cutout.png",
+          "size": 458023,
+          "type": "image/png"
+        },
+        "abraziv-jar-cutout.png": {
+          "blob": "23dcca1b580734319cf9aca3ba049970",
+          "name": "abraziv-jar-cutout.png",
+          "size": 1300107,
+          "type": "image/png"
         }
       },
       "name": "Cutouts",
@@ -84,12 +132,20 @@
         "floor-cleaner-magnolia-1l-cutout.png",
         "dishwashing-liquid-lemon-cutout.png",
         "cream-cleaner-cutout.png",
-        "cooktop-cleaner-degreaser-cutout.png",
         "glass-cleaner-cutout.png",
         "mold-remover-cutout.png",
         "hand-sanitizer-500ml-cutout.png",
         "acid-klorhidrik-1l-cutout.png",
-        "varikin-1l-cutout.png"
+        "varikin-1l-cutout.png",
+        "dishwashing-liquid-4l-cutout.png",
+        "dishwashing-liquid-1l-cutout.png",
+        "liquid-soap-3l-grapefruit-cutout.png",
+        "liquid-soap-3l-green-apple-cutout.png",
+        "liquid-soap-3l-lemon-cutout.png",
+        "liquid-soap-3l-cocos-cutout.png",
+        "abraziv-5kg-cutout.png",
+        "pot-descaler-cutout.png",
+        "abraziv-jar-cutout.png"
       ],
       "tile": "m"
     },
@@ -130,6 +186,12 @@
           "name": "kireq-post-a.jpg",
           "size": 75961,
           "type": "image/jpeg"
+        },
+        "cooktop-cleaner-cutout-paused.png": {
+          "blob": "7b689509c9cebbb26a4e2f57ef55be3b",
+          "name": "cooktop-cleaner-cutout-paused.png",
+          "size": 598204,
+          "type": "image/png"
         }
       },
       "name": "Legacy",
@@ -139,7 +201,8 @@
         "kireq-post-a.jpg",
         "kirec-post-b.jpg",
         "cream-cleaner-vim-post.jpg",
-        "dishwashing-gentle-clean-post.jpg"
+        "dishwashing-gentle-clean-post.jpg",
+        "cooktop-cleaner-cutout-paused.png"
       ],
       "tile": "m"
     },
@@ -174,6 +237,18 @@
           "name": "value-seal-as-printed.png",
           "size": 22247,
           "type": "image/png"
+        },
+        "pers-personal-care.png": {
+          "blob": "052fd74ef085b76dbee4e1e12ccb91d1",
+          "name": "pers-personal-care.png",
+          "size": 267223,
+          "type": "image/png"
+        },
+        "pers-personal-care.pdf": {
+          "blob": "8a0af7ec3dbb0126767a60c646aecec5",
+          "name": "pers-personal-care.pdf",
+          "size": 316646,
+          "type": "application/pdf"
         }
       },
       "name": "Logos",
@@ -182,7 +257,9 @@
         "pers-homecare-white.png",
         "pers-homecare-swirl-as-printed.png",
         "pers-personalcare-as-printed.png",
-        "value-seal-as-printed.png"
+        "value-seal-as-printed.png",
+        "pers-personal-care.png",
+        "pers-personal-care.pdf"
       ],
       "tile": "l"
     },
@@ -302,9 +379,9 @@
   ],
   "lastChange": {
     "by": "Zgjim",
-    "at": "2026-12-09T18:00:00Z",
+    "at": "2026-12-09T18:20:00Z",
     "via": "Claude chat",
-    "note": "Fixed Super Bleach 4 L cut-out label; packs tilted on single-pack templates; equal gaps in multi-pack rows; Equation labels removed; Duo raised clear of the logo; festive Greeting with five packs; headline line-height raised for diacritics; layout rules in social.md."
+    "note": "Cooktop Cleaner paused; 13 new cut-outs (dishwashing 4 L and 1 L, floor cleaner, four 3 L liquid soaps, glass cleaner, disinfect bleach, Abraziv 5 kg and jar, cream cleaner, Pot descaler); personal-care logo from the original vector file with its rules; tilt now optional and mixed."
   },
   "layout": "files",
   "libraries": [],

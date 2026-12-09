@@ -18,8 +18,8 @@
 .g-cream { background: var(--cream); color: var(--ink); }
 
 /* Type */
-.pp-head { position: absolute; margin: 0; font-family: var(--font-display); font-weight: 800; font-size: 150px; line-height: 0.88; text-transform: uppercase; }
-.pp-head-s { position: absolute; margin: 0; font-family: var(--font-display); font-weight: 800; font-size: 110px; line-height: 0.9; text-transform: uppercase; }
+.pp-head { position: absolute; margin: 0; font-family: var(--font-display); font-weight: 800; font-size: 150px; line-height: 1.0; text-transform: uppercase; }
+.pp-head-s { position: absolute; margin: 0; font-family: var(--font-display); font-weight: 800; font-size: 110px; line-height: 1.02; text-transform: uppercase; }
 .pp-num { font-family: var(--font-display); font-style: italic; font-weight: 800; font-size: 340px; line-height: 0.8; }
 .pp-label { font-family: var(--font-display); font-weight: 800; font-size: 48px; line-height: 1; text-transform: uppercase; }
 .n-sun { color: var(--sun); }
