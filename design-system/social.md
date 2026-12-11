@@ -114,3 +114,20 @@ Social supports the shelf. Pers is bought in shops, on price and visibility, so 
 
 - The caption never repeats what the image already says (headline, steps, product names on a row). It adds what the image cannot: why, how long, when, a small method, or a question.
 - Two to four short sentences, then "Kërkojeni Pers në dyqanin tuaj." where it fits, then the hashtags.
+
+## Mascots
+
+Three original characters, each with one job, so followers learn who stands for what.
+
+| Mascot | Job | Products | Grounds |
+|---|---|---|---|
+| Xixa (sparkle) | Shine | Glass Cleaner, Super Bleach in the bathroom, Cream Cleaner, festive posts | `blue`, `red`; never `sun` |
+| Pika (drop) | How much to use | Dish liquid dosage, Floor Cleaner, Pot descaler | `sun`, `blue`; never `red` |
+| Shkuma (foam) | Washing | Dish liquid, liquid soaps (with the personal-care logo), Abraziv, family moments | `red`, `sun`; never `blue` |
+
+- One mascot per post. The only exception is a family post on a holiday, such as New Year.
+- The mascot is smaller than the pack and never covers the pack, the logo or text. Run the overlap check with the mascot counted as text.
+- At most two mascot posts a week, so the weekly analysis can compare posts with and without them.
+- Same shape, colours and name every time; only the expression changes (happy, wink, joy, cheer).
+- The first time a mascot appears, the caption introduces it in one sentence.
+- Before any print or packaging use, run a trademark check.

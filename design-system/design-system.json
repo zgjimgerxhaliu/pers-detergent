@@ -361,6 +361,96 @@
         "varikin-1l.png"
       ],
       "tile": "m"
+    },
+    "Mascots": {
+      "files": {
+        "xixa-happy.png": {
+          "blob": "22d672a5c57d7e9313a7248f881542de",
+          "name": "xixa-happy.png",
+          "size": 60830,
+          "type": "image/png"
+        },
+        "xixa-wink.png": {
+          "blob": "2834916a3fd229395068878653aa2b0d",
+          "name": "xixa-wink.png",
+          "size": 61847,
+          "type": "image/png"
+        },
+        "xixa-joy.png": {
+          "blob": "30cd4c996fae1e81ca50b69b70932d93",
+          "name": "xixa-joy.png",
+          "size": 60039,
+          "type": "image/png"
+        },
+        "xixa-cheer.png": {
+          "blob": "a81d3699653cb2f851261829a4dcb4d7",
+          "name": "xixa-cheer.png",
+          "size": 60039,
+          "type": "image/png"
+        },
+        "pika-happy.png": {
+          "blob": "1259f02a06ffbbad6481b962d7924023",
+          "name": "pika-happy.png",
+          "size": 58708,
+          "type": "image/png"
+        },
+        "pika-wink.png": {
+          "blob": "a93cbbf74698c66f2a28c42c5b7d4311",
+          "name": "pika-wink.png",
+          "size": 59909,
+          "type": "image/png"
+        },
+        "pika-joy.png": {
+          "blob": "7e416e101434bb12204c2a825b4e64c7",
+          "name": "pika-joy.png",
+          "size": 60164,
+          "type": "image/png"
+        },
+        "pika-cheer.png": {
+          "blob": "d93a25ecbf526a5509afebe2f0d6df19",
+          "name": "pika-cheer.png",
+          "size": 60425,
+          "type": "image/png"
+        },
+        "shkuma-happy.png": {
+          "blob": "13594b198ce40eb49a83e9e5e7281186",
+          "name": "shkuma-happy.png",
+          "size": 57200,
+          "type": "image/png"
+        },
+        "shkuma-wink.png": {
+          "blob": "53a24581b2f3a3c4aee33e9f33a4494d",
+          "name": "shkuma-wink.png",
+          "size": 58372,
+          "type": "image/png"
+        },
+        "shkuma-joy.png": {
+          "blob": "2af08ae4640d71ee49ef32cd2dfb9801",
+          "name": "shkuma-joy.png",
+          "size": 57351,
+          "type": "image/png"
+        },
+        "shkuma-cheer.png": {
+          "blob": "aea79d8adcecc8eed8142dfd51437da0",
+          "name": "shkuma-cheer.png",
+          "size": 56455,
+          "type": "image/png"
+        }
+      },
+      "order": [
+        "xixa-happy.png",
+        "xixa-wink.png",
+        "xixa-joy.png",
+        "xixa-cheer.png",
+        "pika-happy.png",
+        "pika-wink.png",
+        "pika-joy.png",
+        "pika-cheer.png",
+        "shkuma-happy.png",
+        "shkuma-wink.png",
+        "shkuma-joy.png",
+        "shkuma-cheer.png"
+      ]
     }
   },
   "blobs": {},
@@ -379,9 +469,9 @@
   ],
   "lastChange": {
     "by": "Zgjim",
-    "at": "2026-12-09T18:30:00Z",
+    "at": "2026-12-11T07:20:00Z",
     "via": "Claude chat",
-    "note": "New CarouselPost and Reel templates with rules."
+    "note": "Three mascots added (Xixa, Pika, Shkuma) with roles, grounds and usage rules."
   },
   "layout": "files",
   "libraries": [],
