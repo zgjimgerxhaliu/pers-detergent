@@ -13,7 +13,7 @@ Every claim on a pack or post must be true and provable. These items were found 
 | "Higjienë e thellë" | Floor cleaner poster | Implies disinfection for a floor cleaner. | Replace with "Pastrim i thellë". |
 | "Dermatologically tested" seal | Floor cleaner | Needs a test report. The seal text on the render is also garbled. | Remove unless tested. |
 | "Certified" seal | Glass cleaner | Certified by whom, for what. | Remove or name the certificate. |
-| "ISO 9001:2015" | Abraziv | True only if the producing company holds the certificate. | Keep if the certificate is current. |
+| "ISO 9001:2015" | Abraziv | True only if P.M.K. Inxhiniering – Prokim holds a current certificate. | Keep only if that certificate is current; otherwise remove at the next reprint. |
 
 ## Names and trademarks
 
@@ -23,13 +23,10 @@ Every claim on a pack or post must be true and provable. These items were found 
 
 ## Manufacturer block
 
-Three different company blocks appear on current labels:
+Pers has one manufacturer: P.M.K. Inxhiniering – Prokim, Lipjan, Kosova. It is the only company named on packs, posts, captions and documents.
 
-- "P.M.K. Industry Pro. Shpk." (hand sanitizer)
-- "PROKIM SH.P.K., Ekonomike, Ferizaj, +383 44 250 390" (Abraziv)
-- "P.M.K. Inxhiniering – Prokim, Lipjan" (liquid soap)
-
-Use one block on every pack: the legal entity that produces and places the product on the market, with its address and contact. Confirm with your registration documents.
+- Packs, posts and captions use only: P.M.K. Inxhiniering – Prokim, Lipjan, 14000, Kosova.
+- Some older label artwork (the Abraziv and hand sanitizer labels) still prints other company details. Replace them with the block above at the next label reprint, and never repeat them in posts or captions.
 
 ## Mandatory label content to check before print
 
