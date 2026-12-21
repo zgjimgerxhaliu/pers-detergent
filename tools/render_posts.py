@@ -80,8 +80,10 @@ def page(p):
 def story(p, post):
     g = p.get("story_ground") or STORY[p["ground"]]
     ink = "#1a1612" if g == "sun" else "#fff"
+    care = p.get("logo") == "care" and g != "blue"  # the personal-care badge never sits on blue
+    top = f'<img src="{logo("care")}" style="position:absolute;top:264px;left:420px;width:240px">' if care else f'<img src="{logo("red" if g == "sun" else "white")}" style="position:absolute;top:264px;left:472px;width:136px">'
     return f"""<style>{CSS}</style><div style="position:relative;width:1080px;height:1920px;background:{COL[g]};color:{ink};font-family:'Barlow Condensed';font-weight:800;text-transform:uppercase;text-align:center">
-<img src="{logo('red' if g == 'sun' else 'white')}" style="position:absolute;top:264px;left:472px;width:136px">
+{top}
 <div style="position:absolute;top:390px;left:0;right:0"><span style="display:inline-block;padding:8px 24px;border-radius:999px;background:{'#1a1612' if g == 'sun' else '#fff'};color:{'#fff' if g == 'sun' else '#1a1612'};font-size:34px;line-height:1;letter-spacing:.04em">{p.get('story_pill', 'Postim i ri')}</span></div>
 <img src="{post.as_uri()}" style="position:absolute;left:160px;top:470px;width:760px;height:950px;border-radius:32px;box-shadow:0 30px 60px rgba(26,22,18,.35)">
 <div style="position:absolute;left:0;right:0;top:1478px;font-size:68px;line-height:1">Shikojeni në profil</div></div>"""
