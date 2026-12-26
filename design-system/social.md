@@ -104,6 +104,17 @@ Social supports the shelf. Pers is bought in shops, on price and visibility, so 
 - Two posts with a row of four or more packs never run on consecutive days.
 - Cooktop Cleaner is paused: its cut-out is in Legacy and it does not appear in posts.
 
+### New in the rotation (added 26 Dec 2026): Anti Calcare with Vinegar, 750 mL
+
+- Two products, both home care, neither posted yet: raspberry scent (pink, `anti-calcare-raspberry-750ml-cutout.png`) and the clear one (`anti-calcare-vinegar-750ml-cutout.png`). Albanian name on the label: "Pers Heqës i gëlqeres me uthull".
+- Rotation: they join after Disinfect Bleach, one at a time, never both in the same week. Keep them at least a week away from a Pot descaler post, which has the same limescale subject.
+- Grounds: raspberry on `sun` or `blue`, never `red`; clear on `blue` or `red`.
+- Show the front only. The spray head reaches far to the left: keep the headline above or left of it and run the overlap check.
+- Facts allowed (from the label): removes limescale, water marks and soap residue from taps, tiles, sinks, shower cabins and stainless steel; spray, leave 1 to 2 minutes, wipe with a damp cloth, rinse.
+- Every caption says to rinse, and not to use it on marble, natural stone, aluminium or damaged enamel.
+- Never mix with bleach or chlorine products (label warning). Never in one post, row or carousel with Super Bleach, Disinfect Bleach or Varikin, unless the post is the safety tip about not mixing them.
+- No claim about germs or disinfection.
+
 ## Carousel and reel
 
 - Carousel: 5 to 10 slides of 1080 × 1350. Cover, one idea per slide, a closing slide that asks people to save it. One pack per step slide, ground changes every slide, slide counter top right. Best for checklists and how-tos, which people save.
