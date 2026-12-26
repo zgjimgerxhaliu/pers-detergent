@@ -107,6 +107,8 @@ Social supports the shelf. Pers is bought in shops, on price and visibility, so 
 ### New in the rotation (added 26 Dec 2026): Anti Calcare with Vinegar, 750 mL
 
 - Two products, both home care, neither posted yet: raspberry scent (pink, `anti-calcare-raspberry-750ml-cutout.png`) and the clear one (`anti-calcare-vinegar-750ml-cutout.png`). Albanian name on the label: "Pers Heqës i gëlqeres me uthull".
+- Availability (owner, 26 Dec 2026): they reach shops later in January 2027, exact date not given. No post is dated before 1 February 2027 unless the owner confirms an earlier date. From the 18 January report on, prepare the first draft and ask in one line whether they are in shops; do not schedule it before he says yes.
+- Main selling point (owner, 26 Dec 2026): vinegar. Every post on these two leads with it, in the headline or the first caption line, together with the limescale benefit. Wording as on the label: "me uthull", for example "Me uthull, kundër gëlqeres". Use "me bazë uthulle" (vinegar-based) only once the owner confirms the recipe supports it. Never stretch it to "natural", "eco", "chemical-free" or "safe for everything".
 - Rotation: they join after Disinfect Bleach, one at a time, never both in the same week. Keep them at least a week away from a Pot descaler post, which has the same limescale subject.
 - Grounds: raspberry on `sun` or `blue`, never `red`; clear on `blue` or `red`.
 - Show the front only. The spray head reaches far to the left: keep the headline above or left of it and run the overlap check.
